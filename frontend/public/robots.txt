@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /workspace
+Disallow: /demo
+
+Sitemap: https://estateflow-coral.vercel.app/sitemap.xml
